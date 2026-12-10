@@ -38,7 +38,7 @@
 }
 
 .hero__naslov {
-  margin-block: var(--s-6) var(--s-7);
+  margin-block: var(--s-6) clamp(var(--s-7), 4.5vw, var(--s-8));
   font-size: var(--t-3xl);
   line-height: var(--leading-tight);
   letter-spacing: -0.015em;
